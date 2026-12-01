@@ -2,7 +2,7 @@
 
 This repository contains the code to reproduce the results published in:
 
-Silvia Corbara and Alejandro Moreo (2024). [Forging the Forger: An Attempt to Improve Authorship Verification via Data Augmentation](https://ieeexplore.ieee.org/abstract/document/10718301).*IEEE Access*, 12, pp. 171911–171925.
+Silvia Corbara and Alejandro Moreo (2024). [Forging the Forger: An Attempt to Improve Authorship Verification via Data Augmentation](https://ieeexplore.ieee.org/abstract/document/10718301). *IEEE Access*, 12, pp. 171911–171925.
 
 ## Abstract
 
