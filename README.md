@@ -1,5 +1,10 @@
 # Data Augmentation for Authorship Verification
 
+This repository contains the code to reproduce the results published in:
+
+Silvia Corbara and Alejandro Moreo (2024). [Forging the Forger: An Attempt to Improve Authorship Verification via Data Augmentation](https://ieeexplore.ieee.org/abstract/document/10718301).  
+*IEEE Access*, 12, pp. 171911–171925.
+
 ## Abstract
 
 **Authorship Verification (AV)** is a text classification task, where the goal is to infer whether a text has been written by one specific author or by someone else.
@@ -38,7 +43,7 @@ and with two learning algorithms for the AV classifier:
 - Convolutional Neural Network (NN). 
 
 
-### Code 
+## Code 
 
 The code is organized as follows in the `src` directory:
 - `main.py`
@@ -49,21 +54,17 @@ The code is organized as follows in the `src` directory:
 - `general`: directory with the code for various purposes (plotting: `visualization.py`, test for statistical significance: `significance_test.py`, processing the datasets: `dataloader.py` and `process_dataset.py`).
 
 
-### References
+## Quickstart
 
-Silvia Corbara and Alejandro Moreo (2024). [Forging the Forger: An Attempt to Improve Authorship Verification via Data Augmentation](https://ieeexplore.ieee.org/abstract/document/10718301).
-*IEEE Access*, 12, pp. 171911–171925.
-
-
-# Quickstart
-## Installation
+### Installation
 ```shell
 mkvirtualenv -p python3.9 av_aug
 source av_aug/bin/activate
 pip install -r requirements.txt
 ```
 Remember to download the dataset(s), and to update the dataset folder in the variable DATA_PATH in `main.py` if needed.
-## Run
+
+### Run
 Example to run the AV experiment on the pan11 dataset, using the SVM classifier and no augmentation.
 ```
 python main.py -dataset pan11 -classifier svm
@@ -83,7 +84,8 @@ Example to run the AV experiment on the TweepFake dataset, employing data augmen
 ```
 python main.py -dataset tweepfake -classifier nn --generator embedTrans --training_policy LMT --devices 1,2
 ```
-## Output
+
+### Output
 The processed dataset is stored as a pickle file for future use (see PICKLES_PATH in `main.py`). Similarly, the various models (both generators and classifiers) are stored in the respective directory (see MODELS_PATH in `main.py`).
 
 The results of the classification are stored as:
