@@ -27,7 +27,7 @@ Each AV experiment is done by iteratively taking each author in the dataset as t
 We experiment with three different generator architectures:
 - GRU 
 - Transformer
-- Gpt2
+- GPT2
 
 with two training policies for the generators:
 - one inspired by standard Language Models (LMT)
@@ -51,9 +51,8 @@ The code is organized as follows in the `src` directory:
 
 ### References
 
-(preliminary experiments)
-
-Silvia Corbara, Alejandro Moreo. 2023. Enhancing Adversarial Authorship Verification with Data Augmentation. 13th Italian Information Retrieval Workshop (IIR 2023). https://ceur-ws.org/Vol-3448/paper-11.pdf
+Silvia Corbara and Alejandro Moreo (2024). [Forging the Forger: An Attempt to Improve Authorship Verification via Data Augmentation](https://ieeexplore.ieee.org/abstract/document/10718301).
+*IEEE Access*, 12, pp. 171911–171925.
 
 
 # Quickstart
